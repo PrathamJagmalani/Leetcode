@@ -8,7 +8,7 @@ class Solution {
             else start=mid+1;
            
         }
-         if(start<=letters.length && letters[start]<=target) return letters[0];
-        return letters[start];
+         
+          return letters[start] <= target ? letters[0] : letters[start];
     }
 }
