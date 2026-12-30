@@ -5,12 +5,13 @@ class Solution {
         
         List<Integer> list=new ArrayList<>();
         int i=0;
+        int start=0;
         while(i<nums1.length){
         if(i>0 && nums1[i]==nums1[i-1]){
             i++;
             continue;
         }
-        int start=0;
+        
         int end=nums2.length-1;
        int target=nums1[i];
         
