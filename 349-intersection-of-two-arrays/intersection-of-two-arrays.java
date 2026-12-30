@@ -29,6 +29,7 @@ class Solution {
             }else if(nums2[mid]<target) start=mid+1;
             else end=mid-1;
         }
+        if(start>=nums2.length) break;
         i++;
       }
       int[] result=new int[list.size()];
