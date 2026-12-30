@@ -24,6 +24,7 @@ class Solution {
 
             if(nums2[mid]==target){
              list.add(target);
+             start=mid+1;
              break;
             }else if(nums2[mid]<target) start=mid+1;
             else end=mid-1;
