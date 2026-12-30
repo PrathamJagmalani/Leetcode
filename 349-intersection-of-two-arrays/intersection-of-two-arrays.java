@@ -1,5 +1,8 @@
 class Solution {
     public int[] intersection(int[] nums1, int[] nums2) {
+        if(nums1.length>nums2.length){
+           return intersection(nums2,nums1);
+        }
         Arrays.sort(nums1);
         Arrays.sort(nums2);
         
